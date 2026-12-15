@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.24,"west":1.08,"north":51.25,"east":1.09},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/253814982",51.24477,1.08005,"","amenity/post_box"],["way/766206600",51.24967,1.08939,"St. Mary's","amenity/place_of_worship"]]}

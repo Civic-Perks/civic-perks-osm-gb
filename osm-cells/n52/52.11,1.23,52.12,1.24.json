@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.11,"west":1.23,"north":52.12,"east":1.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3079207551",52.11605,1.23376,"","amenity/post_box"],["way/535561722",52.11876,1.23866,"Hill Farm","landuse/farmyard"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.25,"west":-3.71,"north":50.26,"east":-3.7},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/9284236605",50.25208,-3.70147,"","amenity/post_box"],["way/489104264",50.25484,-3.70031,"Ford Cemetery","landuse/cemetery"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.61,"west":0.21,"north":52.62,"east":0.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3900506593",52.61479,0.21849,"","amenity/post_box"],["way/559281984",52.61834,0.21723,"Sayer's Field","landuse/farmland"]]}

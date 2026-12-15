@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":53.44,"west":0.09,"north":53.45,"east":0.1},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12007227697",53.44106,0.09965,"","amenity/post_box"],["way/205781763",53.44263,0.0952,"Grainthorpe Substation","power/substation"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":52.19,"west":0.56,"north":52.2,"east":0.57},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6042339602",52.19248,0.56998,"","amenity/post_box"],["way/471830816",52.19812,0.56586,"Witham's Farm","landuse/farmyard"]]}

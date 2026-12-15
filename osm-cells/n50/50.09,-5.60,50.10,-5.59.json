@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.09,"west":-5.6,"north":50.1,"east":-5.59},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/434544164",50.09646,-5.59371,"","amenity/post_box"],["node/682270248",50.0966,-5.5934,"Bus Shelter","highway/bus_stop"]]}

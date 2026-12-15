@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":51.61,"west":0.79,"north":51.62,"east":0.8},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7726658928",51.61828,0.79507,"Essex Marina Office","highway/bus_stop"],["way/50638659",51.619,0.79657,"","amenity/parking"]]}

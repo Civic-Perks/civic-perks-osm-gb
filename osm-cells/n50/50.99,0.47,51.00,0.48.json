@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":50.99,"west":0.47,"north":51,"east":0.48},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5746531754",50.99066,0.47723,"","amenity/post_box"],["node/5746531750",50.99067,0.47769,"Rutley Close","highway/bus_stop"]]}
