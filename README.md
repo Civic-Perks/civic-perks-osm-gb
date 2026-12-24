@@ -4,8 +4,9 @@ The named places and the cities of **United Kingdom** (GB), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 3,401,573 places in 257 part(s) of this repository
-- 111,765 cities, towns, villages and hamlets in 9 file(s) under `cities/`
+- 3,403,728 places in 258 part(s) of this repository
+- 111,805 cities, towns, villages and hamlets in 9 file(s) under `cities/`
+- 340,241 transport stops and 15,331 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **77 cities**, **1,613 towns** and 110,075 smaller settlements, 111,765 rows in all:
+The cities and towns this repository names — **77 cities**, **1,612 towns** and 110,116 smaller settlements, 111,805 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -1330,7 +1331,6 @@ The cities and towns this repository names — **77 cities**, **1,613 towns** an
 | Royal Tunbridge Wells | town | 51.1371 | 0.2673 |
 | Royal Wootton Bassett | town | 51.5418 | -1.9047 |
 | Royston | town | 52.0473 | -0.0246 |
-| Royston | town | 53.5983 | -1.4569 |
 | Royton | town | 53.5652 | -2.1236 |
 | Rugby | town | 52.3727 | -1.2620 |
 | Rugeley | town | 52.7589 | -1.9362 |
